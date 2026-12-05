@@ -1,0 +1,4 @@
+tensorflow==버전
+streamlit
+numpy
+pillow
